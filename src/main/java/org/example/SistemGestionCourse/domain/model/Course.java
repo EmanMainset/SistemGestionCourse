@@ -60,6 +60,14 @@ public class Course {
     public void setMaxCapacity(Integer maxCapacity) {
         this.maxCapacity = maxCapacity;
     }
+
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (!(o instanceof Course course)) return false;
+        return Objects.equals(id, course.id);
+    }
+
     @Override
     public int hashCode() {
         return Objects.hashCode(id);
@@ -70,5 +78,4 @@ public class Course {
         return "Course{id=%s, code='%s', name='%s', maxCapacity=%s}"
                 .formatted(id, code, name, maxCapacity);
     }
-
 }

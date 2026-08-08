@@ -1,4 +1,4 @@
-package org.example.SistemGestionCourse.aplication.exceptions;
+package org.example.SistemGestionCourse.domain.exceptions;
 
 public class StudentNotFoundException extends BusinessException {
 

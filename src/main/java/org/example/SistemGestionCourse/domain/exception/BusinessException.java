@@ -1,4 +1,4 @@
-package org.example.SistemGestionCourse.aplication.exceptions;
+package org.example.SistemGestionCourse.domain.exceptions;
 
 public class BusinessException extends RuntimeException {
     public BusinessException(String message) {
