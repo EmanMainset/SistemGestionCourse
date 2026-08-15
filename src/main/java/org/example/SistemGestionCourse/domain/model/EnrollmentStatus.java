@@ -1,4 +1,4 @@
-package org.example.SistemGestionCourse.domain.models;
+package org.example.SistemGestionCourse.domain.model;
 
 public enum EnrollmentStatus {
     ACTIVE,

@@ -3,7 +3,7 @@ package org.example.SistemGestionCourse.domain.model;
 import java.time.LocalDate;
 import java.util.Objects;
 
-public class Student {
+public class StudentModel {
 
     private Long id;
     private String firstName;
@@ -11,10 +11,10 @@ public class Student {
     private String email;
     private LocalDate birthDate;
 
-    public Student() {
+    public StudentModel() {
     }
 
-    public Student(Long id, String firstName, String lastName, String email, LocalDate birthDate) {
+    public StudentModel(Long id, String firstName, String lastName, String email, LocalDate birthDate) {
         this.id = id;
         this.firstName = firstName;
         this.lastName = lastName;
@@ -65,7 +65,7 @@ public class Student {
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
-        if (!(o instanceof Student student)) return false;
+        if (!(o instanceof StudentModel student)) return false;
         return Objects.equals(id, student.id);
     }
 

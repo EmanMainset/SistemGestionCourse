@@ -1,4 +1,4 @@
-package org.example.SistemGestionCourse.domain.models;
+package org.example.SistemGestionCourse.domain.model;
 
 import java.time.LocalDate;
 import java.util.Objects;
