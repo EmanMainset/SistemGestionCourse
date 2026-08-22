@@ -17,15 +17,6 @@ import org.springframework.stereotype.Service;
 import java.time.LocalDate;
 import java.util.List;
 
-/**
- * Implementación de {@link EnrollmentService}.
- * <p>
- * A diferencia de {@code StudentServiceImpl} y {@code CourseServiceImpl},
- * depende de TRES repositorios: necesita {@code StudentRepository} y
- * {@code CourseRepository} para verificar que ambos existan antes de
- * inscribir, además de su propio {@code EnrollmentRepository}. Esto es
- * normal en un Service que orquesta una relación entre dos entidades.
- */
 @Service
 public class EnrollmentServiceImpl implements EnrollmentService {
 
